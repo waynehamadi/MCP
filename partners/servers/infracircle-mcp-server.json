@@ -1,0 +1,42 @@
+{
+  "name": "infracircle-mcp-server",
+  "title": "infracircle",
+  "summary": "Find the best bare metal server: prices, specs, locations and provider ratings of dedicated servers.",
+  "description": "infracircle lists the dedicated servers that hosting providers sell, one row each. Its remote MCP server lets an agent search them by cores, RAM, storage, budget, country or region, disk type and CPU, and gives each server's price a month in US dollars, its specs, where it is and its order page. It also gives each provider's rating out of 5 stars, the uptime its SLA promises and its outages in the last 90 days. It only reads its own list of servers, needs no key and no account, and sells no servers.",
+  "kind": "mcp",
+  "vendor": "Partner",
+  "license": {
+    "name": "MIT",
+    "url": "https://github.com/Infracircle/infracircle-mcp/blob/main/LICENSE"
+  },
+  "icon": "https://raw.githubusercontent.com/Infracircle/infracircle-mcp/main/assets/logo.png",
+  "externalDocumentation": {
+    "title": "infracircle MCP docs",
+    "url": "https://infracircle.dev/docs/mcp"
+  },
+  "repository": {
+    "url": "https://github.com/Infracircle/infracircle-mcp",
+    "source": "server.json"
+  },
+  "remote": "https://infracircle.dev/mcp",
+  "remoteType": "streamable-http",
+  "supportContactInfo": {
+    "name": "customer support contact",
+    "email": "wayne@infracircle.dev"
+  },
+  "visibility": "true",
+  "categories": "Compute",
+  "tags": ["bare-metal", "dedicated-servers", "hosting", "servers"],
+  "useCases": [
+    {
+      "name": "Find a server for a budget",
+      "description": "find_servers returns the dedicated servers that match cores, RAM, storage, place and a monthly budget, the most server that budget buys first, each with its order page."
+    },
+    {
+      "name": "Check a provider",
+      "description": "get_provider returns one hosting provider's rating, promised uptime, recent outages, countries and servers in stock."
+    }
+  ],
+  "versionName": "original",
+  "customProperties": { "x-ms-preview": false }
+}
